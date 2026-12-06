@@ -10,10 +10,7 @@ Format: `[#] prompt` → `outcome / what I corrected`
 
 ## [1] 2026-12-06 — kickoff
 
-> I have provided you with data and info required to start the project, go through them and do research on the task to be done, beak
-> the task into few todo steps and lets do them one by one, before moving to each you tell me waht we are going to do and once done
-> you tell me what we have done, and do not move to next step until told. Lets start with resaeach and required folder structure
-> and file, within the folder there will be both problem statemetn in diff folders, and will also track of the prompt.
+> I have provided you with data and info required to start the project, go through them and do research on the task to be done, beak the task into few todo steps and lets do them one by one, before moving to each you tell me waht we are going to do and once done you tell me what we have done, and do not move to next step until told. Lets start with resaeach and required folder structure and file, within the folder there will be both problem statemetn in diff folders, and will also keep track of the prompt.
 
 → Outcome: read PDF/mail/data, profiled Problem A, read all 30 Problem B claims, created folder structure + this log.
   Working agreement: step-by-step, announce before / summarise after, do not advance until told.
@@ -53,3 +50,15 @@ Format: `[#] prompt` → `outcome / what I corrected`
 > push in github and do not show claude in contributer
 
 → Outcome: removed the Co-Authored-By trailer from the earlier commit (amend + force-with-lease), committed A4 without any trailer.
+
+## [8] 2026-12-06 — start Problem B
+
+> Lets solve Problem B based on the resarach we have done
+
+→ Outcome: step B1 (claims c-01..c-15) primary-source verification; notes in solvendo-problem-b/research/.
+
+## [9] 2026-12-06 — push B1
+
+> lets push it
+
+→ Outcome: committed B1 research notes and pushed (no attribution trailer).

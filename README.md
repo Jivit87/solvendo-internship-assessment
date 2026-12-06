@@ -31,7 +31,7 @@ solvendo-internship-assessment/
 3. [x] A2: Baseline matcher (normalise names/legal suffixes, blocking, fuzzy score)
 4. [x] A3: Improve using other fields (jurisdiction, city, date, address), 1-to-many handling, thresholding; stay under 90s, 1 core, offline
 5. [x] A4: run.sh, SETUP.md, matches.csv, claims.json, format check
-6. [ ] B1: Source and verify claims 1–15 against primary documents
+6. [x] B1: Source and verify claims 1–15 against primary documents
 7. [ ] B2: Source and verify claims 16–30
 8. [ ] B3: Calibrate confidences, answers.json, claims_check.json, format check
 9. [ ] Final: package `yourname.zip`, export raw prompt history, checklist
