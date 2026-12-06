@@ -12,10 +12,10 @@ P="$W/pkg"; A="$P/solvendo-problem-a"; B="$P/solvendo-problem-b"
 echo "== structure vs brief"
 for f in solvendo-problem-a/matches.csv solvendo-problem-a/run.sh solvendo-problem-a/SETUP.md solvendo-problem-a/claims.json \
          solvendo-problem-a/src/match.py solvendo-problem-b/answers.json solvendo-problem-b/claims_check.json \
-         prompt_history_raw/PROMPT_HISTORY_RAW.md PROMPT_HISTORY.md README.md SUBMISSION_CHECKLIST.md; do
+         prompt_history_raw/PROMPT_HISTORY_RAW.md PROMPT_HISTORY.md PROMPT_HISTORY.pdf README.md SUBMISSION_CHECKLIST.md; do
     chk "present: $f" "test -s '$P/$f'"; done
 chk "run.sh is executable" "test -x '$A/run.sh'"
-chk "no Solvendo material / junk in zip" "! unzip -Z1 '$ZIP' | grep -Eiq '\.pdf|mail_info|register_[ab]\.csv|sample_key|\.DS_Store|__pycache__|\.git/|\.pyc'"
+chk "no Solvendo material / junk in zip" "! unzip -Z1 '$ZIP' | grep -Eiq 'Two Problems|mail_info|register_[ab]\.csv|sample_key|\.DS_Store|__pycache__|\.git/|\.pyc'"
 chk "no tools/ or zip inside zip" "! unzip -Z1 '$ZIP' | grep -Eq '^tools/|\.zip$'"
 echo "== format checkers (run from the unzipped copy)"
 chk "A: check_format.py matches.csv" "python3 -I '$A/check_format.py' '$A/matches.csv'"

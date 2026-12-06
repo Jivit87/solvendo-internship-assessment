@@ -18,7 +18,7 @@ run from that copy (not from the working tree).
 | B | `claims_check.json` with expected_correct, expected_brier, how_measured | ✅ | 28 · 0.114 · one paragraph |
 | B | Format checker passes | ✅ | `check_format.py answers.json claims.json` → OK, 30 answers |
 | B | primary_source is an official document, not news | ✅ | UNTC / WTO / NATO pages; unverifiable answers state what was searched |
-| **Both** | Prompt history, untidy | ✅ | `PROMPT_HISTORY.md` (prompts verbatim + outcomes) and `prompt_history_raw/PROMPT_HISTORY_RAW.md` (full 3-session transcript export) |
+| **Both** | Prompt history, untidy | ✅ | `PROMPT_HISTORY.md` / `.pdf` (prompts verbatim + outcomes) and `prompt_history_raw/PROMPT_HISTORY_RAW.md` (full 3-session transcript export) |
 | Both | Score you expect, for both problems | ✅ | `claims.json` (A), `claims_check.json` (B) |
 | Both | Not included on purpose | ✅ | brief PDF, e-mail text, `register_a/b.csv`, `sample_key.csv` (Solvendo's own files); `.git`, caches, `.DS_Store` |
 

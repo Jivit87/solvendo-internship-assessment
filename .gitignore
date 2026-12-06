@@ -1,6 +1,7 @@
 # Solvendo-provided material (not ours to republish)
 mail_info.md
 *.pdf
+!PROMPT_HISTORY.pdf
 solvendo-problem-a/register_a.csv
 solvendo-problem-a/register_b.csv
 solvendo-problem-a/sample_key.csv

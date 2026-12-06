@@ -98,3 +98,21 @@ Format: `[#] prompt` → `outcome / what I corrected`
 > push in github
 
 → Outcome: found my verifier script spelled out private strings in its grep pattern; moved the pattern to an env var before committing. Pushed README, checklist, tools/ (no attribution trailer).
+
+## [16] 2026-12-06 — README update
+
+> Update the readme file
+
+→ Outcome: README rewritten (quick start, how each problem works, results, layout, verification, known limits). Not committed or pushed.
+
+## [17] 2026-12-06 — check how to send (zip vs link)
+
+> check if we have to send zip or github link wiht prompt history
+
+→ Outcome: brief allows zip or repo link, prompt history required either way; repo is public and has no raw transcript, so recommended sending the zip (with the repo link in the email as an extra).
+
+## [18] 2026-12-06 — rebuild, re-verify, PDF of the prompt log
+
+> rebuild and rerun the verifier, and also make pdf for prompt and push it in github
+
+→ Outcome: PROMPT_HISTORY.pdf generated from this log (not the raw transcript, which stays out of the public repo), raw history re-exported, zip rebuilt and re-verified, committed and pushed.
