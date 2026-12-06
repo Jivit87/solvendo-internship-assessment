@@ -74,3 +74,15 @@ Format: `[#] prompt` → `outcome / what I corrected`
 > Let's push it in github
 
 → Outcome: committed B2 research notes and pushed (no attribution trailer).
+
+## [12] 2026-12-06 — B3
+
+> Great, let's move to B3. Review all 30 claims together, calibrate confidence based on the actual evidence strength and prepare answers.json and claims_check.json. Make sure every verdict, source and confidence is defensible. Run the format checker, document the expected Brier
+
+→ Outcome: research/build_answers.py (verdict table + Brier self-test) -> answers.json, claims_check.json; B3 notes.
+
+## [13] 2026-12-06 — push B3
+
+> Let's push it in github
+
+→ Outcome: committed answers.json, claims_check.json, calibration notes and the generator script; pushed (no attribution trailer).

@@ -33,5 +33,5 @@ solvendo-internship-assessment/
 5. [x] A4: run.sh, SETUP.md, matches.csv, claims.json, format check
 6. [x] B1: Source and verify claims 1–15 against primary documents
 7. [x] B2: Source and verify claims 16–30
-8. [ ] B3: Calibrate confidences, answers.json, claims_check.json, format check
+8. [x] B3: Calibrate confidences, answers.json, claims_check.json, format check
 9. [ ] Final: package `yourname.zip`, export raw prompt history, checklist

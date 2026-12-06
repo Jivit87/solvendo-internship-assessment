@@ -22,7 +22,7 @@ NOT readable (403 / compressed PDF): icc-cpi.int (Art. 126 text, 1 Jun 2026 rele
 | c-14 | Finland and Sweden both joined NATO in 2023 | contradicted | 0.97 | NATO: Finland 4 Apr 2023 (31st), Sweden 7 Mar 2024 (32nd). |
 | c-15 | TPNW entered into force 22 Jan 2021 | supported | 0.98 | UNTC XXVI-9: "22 January 2021, in accordance with article 15". |
 
-Draft tally: 7 supported · 6 contradicted · 2 unverifiable (c-04, c-12). Draft only — confidences get calibrated across all 30 in B3.
+Draft tally: 8 supported · 5 contradicted · 2 unverifiable (c-04, c-12). (An earlier version of this line said 7/6/2 — miscounted.) Draft only — confidences get calibrated across all 30 in B3.
 
 ## Traps spotted
 - **Count vs signatories confusion:** c-05 (137 signatories vs 125 parties) and c-07/c-26 (TPNW: 96 signatories vs 75 parties, "100th" blends both).

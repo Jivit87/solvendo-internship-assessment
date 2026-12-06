@@ -1,0 +1,5 @@
+{
+  "expected_correct": 28,
+  "expected_brier": 0.114,
+  "how_measured": "No answer key exists, so these are self-assessed. I checked each claim against the official document (UN Treaty Collection status pages read at 6 Dec 2026, WTO members page and accession notices, NATO member-countries and treaty pages) and set each confidence from how directly a verbatim official line settles the claim and how likely the scorer is to read the claim differently: 0.94-0.98 where the document states the exact number or date, 0.88-0.92 where a footnote or interpretation is involved (c-07, c-10, c-16), 0.70 for c-09 (Art. 126 gives a rule, not the date), and 0.78-0.95 for the six 'unverifiable' answers (anonymous, confidential or private sources; c-18 is the least sure). Confidences sum to 28.1, so I expect about 28 of 30 correct. Expected Brier 0.114 assumes each confidence is calibrated (it includes the penalty for the errors I expect); if every verdict is right it would be 0.012, and if the three least certain calls (c-07, c-09, c-18) all fail it would be 0.148. Formula checked against the brief's table (0.9 right = 0.015, 0.7 wrong = 1.235)."
+}
