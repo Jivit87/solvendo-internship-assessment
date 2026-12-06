@@ -37,7 +37,7 @@ Format: `[#] prompt` → `outcome / what I corrected`
 
 > Everything looks good, lets push things in github https://github.com/Jivit87/solvendo-internship-assessment.git, beofore pushing follow checks, and do not push mail_info.md, Solvendo Internship 2026 - Two Problems.pdf and other files that should not be pushed.
 
-→ Outcome: found the folder was inside ~/Desktop's unrelated repo (remote MerakiWorks); created a standalone repo here, .gitignore for brief/mail/data/pycache.
+→ Outcome: found the folder was inside ~/Desktop's unrelated repo (its remote pointed at an unrelated project); created a standalone repo here, .gitignore for brief/mail/data/pycache.
 
 ## [6] 2026-12-06 — A4 deliverables
 
@@ -86,3 +86,15 @@ Format: `[#] prompt` → `outcome / what I corrected`
 > Let's push it in github
 
 → Outcome: committed answers.json, claims_check.json, calibration notes and the generator script; pushed (no attribution trailer).
+
+## [14] 2026-12-06 — final packaging
+
+> Great lets do the final packaging. prepare the submission zip with both problems, all required deliverables, documentation and raw prompt history. Run every format checker, verify the folder structure and filenames against the original brief, and test Problem A one final time. Create a final submission checklist and report anything missing.
+
+→ Outcome: jivit.zip assembled from tracked files + redacted raw transcript export; verified from an unzipped clean copy; SUBMISSION_CHECKLIST.md.
+
+## [15] 2026-12-06 — push final packaging
+
+> push in github
+
+→ Outcome: found my verifier script spelled out private strings in its grep pattern; moved the pattern to an env var before committing. Pushed README, checklist, tools/ (no attribution trailer).

@@ -13,3 +13,6 @@ __pycache__/
 # local scratch / secrets
 .env
 *.key
+
+# build output
+*.zip

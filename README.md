@@ -1,37 +1,37 @@
 # Solvendo Internship 2026 — submission
 
-Deadline: Sun 6 Dec 2026, 23:59 IST. Send `yourname.zip` (one folder per problem) to hr@solvendo.io.
+Two problems, both solved. Deadline: Sun 6 Dec 2026, 23:59 IST → hr@solvendo.io.
+
+| | Problem A — The Reconciler | Problem B — The Verifier |
+|---|---|---|
+| Task | match companies across two 50k-row registers | verify 30 geopolitics claims, with calibrated confidence |
+| Answer | `solvendo-problem-a/matches.csv` | `solvendo-problem-b/answers.json` |
+| Run / how | `./run.sh register_a.csv register_b.csv matches.csv` (stdlib Python 3, offline, ~8 s, 1 core) | `python3 research/build_answers.py` regenerates both JSON files from the evidence table |
+| Expected score | P 0.98 · R 0.90 · F1 0.94 (`claims.json`; sample F1 0.951) | 28/30 correct, Brier 0.114 (`claims_check.json`) |
+| Notes | `experiments/EXPERIMENTS.md` | `research/B1…B3_*.md` |
 
 ```
-solvendo-internship-assessment/
-├── README.md                  this file: plan + status
-├── PROMPT_HISTORY.md          every prompt, verbatim, with outcome notes (deliverable)
-├── RESEARCH.md                findings from reading the brief and data
-├── mail_info.md               original email
-├── Solvendo Internship 2026 - Two Problems.pdf
-├── solvendo-problem-a/        The Reconciler (build)
-│   ├── register_a.csv, register_b.csv, sample_key.csv, check_format.py   (given)
-│   ├── src/                   matcher code
-│   ├── experiments/           eval scripts + EXPERIMENTS.md log
-│   ├── run.sh                 ./run.sh register_a.csv register_b.csv matches.csv   
-│   ├── SETUP.md               offline install steps                                
-│   ├── matches.csv            answer, no header                                    
-│   └── claims.json            expected precision/recall/F1 + how measured         
-└── solvendo-problem-b/        The Verifier (research)
-    ├── claims.json, check_format.py                                                (given)
-    ├── research/              per-claim notes + primary-source citations
-    ├── answers.json           verdict, confidence, primary_source, reasoning       
-    └── claims_check.json      expected_correct, expected_brier, how_measured       
+.
+├── README.md                    this file
+├── SUBMISSION_CHECKLIST.md      final checks against the brief
+├── RESEARCH.md                  first-pass reading of the brief and data
+├── PROMPT_HISTORY.md            my prompts, verbatim, with outcome notes
+├── prompt_history_raw/          full exported conversation transcript (in the zip)
+├── solvendo-problem-a/
+│   ├── run.sh  SETUP.md  matches.csv  claims.json      (required deliverables)
+│   ├── src/                     normalize, blocking, scoring, match, config
+│   ├── experiments/             evaluate.py (own F1 scorer), tune, ablate, perturb_test, EXPERIMENTS.md
+│   └── check_format.py          (given)
+└── solvendo-problem-b/
+    ├── answers.json  claims_check.json                 (required deliverables)
+    ├── research/                B1, B2 (evidence), B3 (calibration), build_answers.py
+    └── claims.json  check_format.py                    (given)
 ```
 
-## Plan (one step at a time; advance only when told)
+Solvendo's own files (the brief PDF, the e-mail, `register_a/b.csv`, `sample_key.csv`) are not republished here;
+put the two registers next to `run.sh` (or pass their paths) to run Problem A.
 
-1. [x] Research + folder structure + prompt tracking
-2. [x] A1: Data deep-dive and evaluation harness (own F1 scorer against sample_key, caveats of the sample)
-3. [x] A2: Baseline matcher (normalise names/legal suffixes, blocking, fuzzy score)
-4. [x] A3: Improve using other fields (jurisdiction, city, date, address), 1-to-many handling, thresholding; stay under 90s, 1 core, offline
-5. [x] A4: run.sh, SETUP.md, matches.csv, claims.json, format check
-6. [x] B1: Source and verify claims 1–15 against primary documents
-7. [x] B2: Source and verify claims 16–30
-8. [x] B3: Calibrate confidences, answers.json, claims_check.json, format check
-9. [ ] Final: package `yourname.zip`, export raw prompt history, checklist
+## How the work went (one step at a time)
+1. Research, folder layout, prompt tracking · 2. A1 data deep-dive + own F1 scorer · 3. A2 baseline (F1 0.922)
+4. A3 improvements, each ablated (F1 0.951) · 5. A4 run.sh/SETUP/claims + clean-room and perturbation tests
+6. B1 claims 1–15 · 7. B2 claims 16–30 · 8. B3 calibration + answers · 9. final packaging and checklist.
