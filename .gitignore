@@ -1,0 +1,15 @@
+# Solvendo-provided material (not ours to republish)
+mail_info.md
+*.pdf
+solvendo-problem-a/register_a.csv
+solvendo-problem-a/register_b.csv
+solvendo-problem-a/sample_key.csv
+
+# OS / Python noise
+.DS_Store
+__pycache__/
+*.pyc
+
+# local scratch / secrets
+.env
+*.key

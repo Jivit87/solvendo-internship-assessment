@@ -1,0 +1,43 @@
+# Prompt history (untidy, as-is)
+
+Solvendo asks for the raw history. This file logs every prompt I send, verbatim, with a short note on what
+happened and what I changed course on. The full raw Claude Code transcript (JSONL) is exported at the end into
+`prompt_history_raw/`.
+
+Format: `[#] prompt` → `outcome / what I corrected`
+
+---
+
+## [1] 2026-12-06 — kickoff
+
+> I have provided you with data and info required to start the project, go through them and do research on the task to be done, beak
+> the task into few todo steps and lets do them one by one, before moving to each you tell me waht we are going to do and once done
+> you tell me what we have done, and do not move to next step until told. Lets start with resaeach and required folder structure
+> and file, within the folder there will be both problem statemetn in diff folders, and will also track of the prompt.
+
+→ Outcome: read PDF/mail/data, profiled Problem A, read all 30 Problem B claims, created folder structure + this log.
+  Working agreement: step-by-step, announce before / summarise after, do not advance until told.
+
+## [2] 2026-12-06 — start Problem A
+
+> Lets start with plan A
+
+→ Outcome: step 2 (A1) data deep-dive + evaluation harness.
+
+## [3] 2026-12-06 — A2 baseline
+
+> Let's move to A2. Build a simple baseline matcher using the A1 findings, with name normalization, candidate blocking and similarity scoring. Test it against the sample key, check precision, recall, F1 and runtime, and document the results. Keep the code modular and don't overcomplicate things. Once done, summarize what we achieved and wait for my approval before moving ahead.
+
+→ Outcome: src/ package (normalize/blocking/scoring/match), results in experiments/EXPERIMENTS.md.
+
+## [4] 2026-12-06 — A3 improvements
+
+> A3 looks good lets move with it, test each improvement, compare F1 and candidate recall with A2
+
+→ Outcome: IDF weights, typo-tolerant tokens, geo/date second block, each as a flag; ablation table in EXPERIMENTS.md.
+
+## [5] 2026-12-06 — A3 approved, push to GitHub
+
+> Everything looks good, lets push things in github https://github.com/Jivit87/solvendo-internship-assessment.git, beofore pushing follow checks, and do not push mail_info.md, Solvendo Internship 2026 - Two Problems.pdf and other files that should not be pushed.
+
+→ Outcome: found the folder was inside ~/Desktop's unrelated repo (remote MerakiWorks); created a standalone repo here, .gitignore for brief/mail/data/pycache.
