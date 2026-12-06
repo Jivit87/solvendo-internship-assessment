@@ -38,7 +38,7 @@ def attach_weights(*row_sets):
                 df[t] = df.get(t, 0) + 1
     for rows in row_sets:
         for r in rows:
-            r["w"] = {t: (math.log(1 + n / df[t]) if CFG["idf"] else 1.0) for t in set(r["tokens"])}
+            r["w"] = {t: (math.log(1 + n / df[t]) if CFG["idf"] else 1.0) for t in dict.fromkeys(r["tokens"])}
 
 
 def scored_pairs(a_rows, b_rows, floor=0.3):

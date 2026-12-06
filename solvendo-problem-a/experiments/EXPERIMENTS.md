@@ -71,3 +71,18 @@ Remaining loss (fp 13, fn 143)
 - ~88 true pairs never reach the scorer: different names (renames) with missing city and/or full date on a side, or empty name. No usable evidence in the row; ceiling ≈ 0.947 recall unless other signals exist.
 - ~55 are candidates scored low (heavy corruptions like `bors` for `brothers`, `insd`, partial tokens).
 - Caveats: thresholds/penalties were tuned on this sample (≈2.5k rows), so expect a small optimism gap on the hidden set; precision is now near-ceiling, so most remaining headroom is recall on hard pairs.
+
+## A4 — deliverables + robustness (2026-12-06)
+Deliverables in `solvendo-problem-a/`: `run.sh`, `SETUP.md`, `matches.csv` (29,542 pairs, format check OK), `claims.json`.
+
+Clean-environment test (Docker daemon unavailable, so a stand-in): deliverable files copied to an empty dir, code dir read-only, `env -i PATH=/usr/bin:/bin` (picked up macOS system Python **3.9.6**), network denied via `sandbox-exec` (verified sockets fail), different cwd + relative paths → exit 0, byte-identical output (md5 9fff28c4…), ~13s. Bad args → usage message, exit 2. Output also identical across 5 PYTHONHASHSEED values (deterministic). Peak RAM 378 MB, ~8s normal.
+
+Perturbation test (`experiments/perturb_test.py`, runs run.sh end-to-end on rebuilt files, truth mapped from the sample key):
+| scenario | rows A/B | P | R | F1 |
+|---|---|---|---|---|
+| S1 shuffled rows + new ids | 50000/50000 | 0.991 | 0.913 | 0.951 |
+| S2 +30% B-name typos, +15% city/date blanked | 50000/50000 | 0.993 | 0.834 | 0.906 |
+| S3 half-size files | ~25000/25000 | 0.992 | 0.912 | 0.950 |
+| S4 noise + half-size | ~25000/25000 | 0.984 | 0.821 | 0.895 |
+Reading: no dependence on ids/order/size (S1, S3 = original). Heavier noise costs recall (typos in the first 6 chars of the brand token defeat blocking), precision stays ≥0.98. Possible future gain: typo-tolerant blocking (e.g. deletion-neighbourhood keys) — not done, since the given noise level doesn't need it.
+Expected score filed in claims.json: P 0.98 / R 0.90 / F1 0.94 (sample 0.951 shaded ~1pt for tuning on the sample).

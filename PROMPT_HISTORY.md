@@ -41,3 +41,15 @@ Format: `[#] prompt` → `outcome / what I corrected`
 > Everything looks good, lets push things in github https://github.com/Jivit87/solvendo-internship-assessment.git, beofore pushing follow checks, and do not push mail_info.md, Solvendo Internship 2026 - Two Problems.pdf and other files that should not be pushed.
 
 → Outcome: found the folder was inside ~/Desktop's unrelated repo (remote MerakiWorks); created a standalone repo here, .gitignore for brief/mail/data/pycache.
+
+## [6] 2026-12-06 — A4 deliverables
+
+> Next is A4, the deliverables for Problem A, Write run.sh, SETUP.md (stdlib only, so nothing to install), matches.csv and claims.json. Test on a clean environment, including a run on perturbed data to check it generalises.
+
+→ Outcome: run.sh, SETUP.md, matches.csv, claims.json, perturbation tests (experiments/perturb_test.py).
+
+## [7] 2026-12-06 — push A4, no Claude attribution
+
+> push in github and do not show claude in contributer
+
+→ Outcome: removed the Co-Authored-By trailer from the earlier commit (amend + force-with-lease), committed A4 without any trailer.

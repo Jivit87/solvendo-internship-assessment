@@ -1,0 +1,6 @@
+{
+  "expected_precision": 0.98,
+  "expected_recall": 0.9,
+  "expected_f1": 0.94,
+  "how_you_measured": "I scored matches.csv against sample_key.csv (2,500 A rows, 1,649 true pairs) with my own F1 scorer (experiments/evaluate.py): precision 0.991, recall 0.913, F1 0.951 (bootstrap 95% CI 0.943-0.958). The thresholds and penalties were tuned on that same sample, so I shaded the sample numbers down by roughly one point to P 0.98 / R 0.90 / F1 0.94, and I checked the pipeline end to end (run.sh) on rebuilt data with new record ids, shuffled rows and half-size files (F1 0.950-0.951, i.e. no dependence on ids, order or size). With extra synthetic noise beyond what the given files contain (30% more typos, 15% more blank city/date) recall falls and F1 is 0.895-0.906 while precision stays at 0.98-0.99, so if the hidden pair is noisier than this one, expect F1 nearer 0.90; if it is generated like this pair, expect about 0.94-0.95. The sample only covers A-side rows, so it cannot check false positives on B rows whose partner is outside it."
+}
