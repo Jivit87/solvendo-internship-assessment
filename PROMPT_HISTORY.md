@@ -62,3 +62,15 @@ Format: `[#] prompt` → `outcome / what I corrected`
 > lets push it
 
 → Outcome: committed B1 research notes and pushed (no attribution trailer).
+
+## [10] 2026-12-06 — B2
+
+> B1 looks good. Let's move to B2 and investigate claims c-16 to c-30 using primary official sources. Verify each claim against its as-of date, record the exact source and supporting evidence, and flag anything unverifiable or uncertain. Save the findings in a separate research file, then summarize the results and wait for my approval before proceeding.
+
+→ Outcome: research/B2_claims_c16-c30.md (separate file); verbatim re-check of NATO pages; searches for official records behind the anonymous/confidential claims.
+
+## [11] 2026-12-06 — push B2
+
+> Let's push it in github
+
+→ Outcome: committed B2 research notes and pushed (no attribution trailer).
